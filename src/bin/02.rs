@@ -12,6 +12,7 @@ fn get_idx(cc: char) -> Option<u64> {
     };
     res
 }
+
 fn get_idx2(cc: char) -> Option<u64> {
     let res = match cc {
         'r' => Some(6),
