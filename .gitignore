@@ -31,3 +31,9 @@ data/timings.json
 
 # macos specifics
 .DS_Store
+data/examples/04-1.txt
+data/examples/04.txt
+.gitignore
+.gitignore
+help
+data/examples/05.txt
